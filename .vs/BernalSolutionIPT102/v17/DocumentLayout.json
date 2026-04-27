@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Mga sawi sa pag ibig\\BernalSolutionIPT102\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6FDFEF4C-8D85-4D4A-8692-FF3B96D03F2D}|RentRoomBlazorWeb\\RentRoomBlazorWeb.csproj|d:\\mga sawi sa pag ibig\\bernalsolutionipt102\\rentroomblazorweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FDFEF4C-8D85-4D4A-8692-FF3B96D03F2D}|RentRoomBlazorWeb\\RentRoomBlazorWeb.csproj|solutionrelative:rentroomblazorweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FDFEF4C-8D85-4D4A-8692-FF3B96D03F2D}|RentRoomBlazorWeb\\RentRoomBlazorWeb.csproj|d:\\mga sawi sa pag ibig\\bernalsolutionipt102\\rentroomblazorweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6FDFEF4C-8D85-4D4A-8692-FF3B96D03F2D}|RentRoomBlazorWeb\\RentRoomBlazorWeb.csproj|solutionrelative:rentroomblazorweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FDFEF4C-8D85-4D4A-8692-FF3B96D03F2D}|RentRoomBlazorWeb\\RentRoomBlazorWeb.csproj|d:\\mga sawi sa pag ibig\\bernalsolutionipt102\\rentroomblazorweb\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FDFEF4C-8D85-4D4A-8692-FF3B96D03F2D}|RentRoomBlazorWeb\\RentRoomBlazorWeb.csproj|solutionrelative:rentroomblazorweb\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FDFEF4C-8D85-4D4A-8692-FF3B96D03F2D}|RentRoomBlazorWeb\\RentRoomBlazorWeb.csproj|d:\\mga sawi sa pag ibig\\bernalsolutionipt102\\rentroomblazorweb\\components\\pages\\editcustomer.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6FDFEF4C-8D85-4D4A-8692-FF3B96D03F2D}|RentRoomBlazorWeb\\RentRoomBlazorWeb.csproj|solutionrelative:rentroomblazorweb\\components\\pages\\editcustomer.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FDFEF4C-8D85-4D4A-8692-FF3B96D03F2D}|RentRoomBlazorWeb\\RentRoomBlazorWeb.csproj|d:\\mga sawi sa pag ibig\\bernalsolutionipt102\\rentroomblazorweb\\components\\pages\\addcustomer.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6FDFEF4C-8D85-4D4A-8692-FF3B96D03F2D}|RentRoomBlazorWeb\\RentRoomBlazorWeb.csproj|solutionrelative:rentroomblazorweb\\components\\pages\\addcustomer.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FDFEF4C-8D85-4D4A-8692-FF3B96D03F2D}|RentRoomBlazorWeb\\RentRoomBlazorWeb.csproj|d:\\mga sawi sa pag ibig\\bernalsolutionipt102\\rentroomblazorweb\\components\\pages\\customers.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6FDFEF4C-8D85-4D4A-8692-FF3B96D03F2D}|RentRoomBlazorWeb\\RentRoomBlazorWeb.csproj|solutionrelative:rentroomblazorweb\\components\\pages\\customers.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FDFEF4C-8D85-4D4A-8692-FF3B96D03F2D}|RentRoomBlazorWeb\\RentRoomBlazorWeb.csproj|d:\\mga sawi sa pag ibig\\bernalsolutionipt102\\rentroomblazorweb\\services\\icustomerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FDFEF4C-8D85-4D4A-8692-FF3B96D03F2D}|RentRoomBlazorWeb\\RentRoomBlazorWeb.csproj|solutionrelative:rentroomblazorweb\\services\\icustomerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FDFEF4C-8D85-4D4A-8692-FF3B96D03F2D}|RentRoomBlazorWeb\\RentRoomBlazorWeb.csproj|d:\\mga sawi sa pag ibig\\bernalsolutionipt102\\rentroomblazorweb\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FDFEF4C-8D85-4D4A-8692-FF3B96D03F2D}|RentRoomBlazorWeb\\RentRoomBlazorWeb.csproj|solutionrelative:rentroomblazorweb\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FDFEF4C-8D85-4D4A-8692-FF3B96D03F2D}|RentRoomBlazorWeb\\RentRoomBlazorWeb.csproj|d:\\mga sawi sa pag ibig\\bernalsolutionipt102\\rentroomblazorweb\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6FDFEF4C-8D85-4D4A-8692-FF3B96D03F2D}|RentRoomBlazorWeb\\RentRoomBlazorWeb.csproj|solutionrelative:rentroomblazorweb\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\BernalSolutionIPT102\\RentRoomBlazorWeb\\appsettings.json",
+              "RelativeDocumentMoniker": "RentRoomBlazorWeb\\appsettings.json",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\BernalSolutionIPT102\\RentRoomBlazorWeb\\appsettings.json",
+              "RelativeToolTip": "RentRoomBlazorWeb\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAADoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-10T13:34:13.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\BernalSolutionIPT102\\RentRoomBlazorWeb\\Program.cs",
+              "RelativeDocumentMoniker": "RentRoomBlazorWeb\\Program.cs",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\BernalSolutionIPT102\\RentRoomBlazorWeb\\Program.cs",
+              "RelativeToolTip": "RentRoomBlazorWeb\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T13:25:46.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomerService.cs",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\BernalSolutionIPT102\\RentRoomBlazorWeb\\Services\\CustomerService.cs",
+              "RelativeDocumentMoniker": "RentRoomBlazorWeb\\Services\\CustomerService.cs",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\BernalSolutionIPT102\\RentRoomBlazorWeb\\Services\\CustomerService.cs",
+              "RelativeToolTip": "RentRoomBlazorWeb\\Services\\CustomerService.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAuwDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T13:23:46.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ICustomerService.cs",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\BernalSolutionIPT102\\RentRoomBlazorWeb\\Services\\ICustomerService.cs",
+              "RelativeDocumentMoniker": "RentRoomBlazorWeb\\Services\\ICustomerService.cs",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\BernalSolutionIPT102\\RentRoomBlazorWeb\\Services\\ICustomerService.cs",
+              "RelativeToolTip": "RentRoomBlazorWeb\\Services\\ICustomerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T13:23:30.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\BernalSolutionIPT102\\RentRoomBlazorWeb\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "RentRoomBlazorWeb\\Models\\Customer.cs",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\BernalSolutionIPT102\\RentRoomBlazorWeb\\Models\\Customer.cs",
+              "RelativeToolTip": "RentRoomBlazorWeb\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T13:22:48.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\BernalSolutionIPT102\\RentRoomBlazorWeb\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "RentRoomBlazorWeb\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\BernalSolutionIPT102\\RentRoomBlazorWeb\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "RentRoomBlazorWeb\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-10T13:19:39.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EditCustomer.razor",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\BernalSolutionIPT102\\RentRoomBlazorWeb\\Components\\Pages\\EditCustomer.razor",
+              "RelativeDocumentMoniker": "RentRoomBlazorWeb\\Components\\Pages\\EditCustomer.razor",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\BernalSolutionIPT102\\RentRoomBlazorWeb\\Components\\Pages\\EditCustomer.razor",
+              "RelativeToolTip": "RentRoomBlazorWeb\\Components\\Pages\\EditCustomer.razor",
+              "ViewState": "AgIAABYAAAAAAAAAAAAiwEMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-10T13:19:32.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddCustomer.razor",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\BernalSolutionIPT102\\RentRoomBlazorWeb\\Components\\Pages\\AddCustomer.razor",
+              "RelativeDocumentMoniker": "RentRoomBlazorWeb\\Components\\Pages\\AddCustomer.razor",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\BernalSolutionIPT102\\RentRoomBlazorWeb\\Components\\Pages\\AddCustomer.razor",
+              "RelativeToolTip": "RentRoomBlazorWeb\\Components\\Pages\\AddCustomer.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-10T13:18:58.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Customers.razor",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\BernalSolutionIPT102\\RentRoomBlazorWeb\\Components\\Pages\\Customers.razor",
+              "RelativeDocumentMoniker": "RentRoomBlazorWeb\\Components\\Pages\\Customers.razor",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\BernalSolutionIPT102\\RentRoomBlazorWeb\\Components\\Pages\\Customers.razor",
+              "RelativeToolTip": "RentRoomBlazorWeb\\Components\\Pages\\Customers.razor",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAiwEsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-10T13:18:17.55Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

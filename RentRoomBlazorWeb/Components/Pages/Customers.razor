@@ -1,0 +1,76 @@
+﻿@page "/customers"
+@rendermode InteractiveServer
+@using RentRoomBlazorWeb.Models
+@using RentRoomBlazorWeb.Services
+@inject ICustomerService CustomerService
+@inject NavigationManager Navigation
+@inject IJSRuntime JS
+@using Microsoft.AspNetCore.Authorization
+@attribute [Authorize]
+
+<h3>Customers</h3>
+
+<div class="mb-2">
+    <input class="form-control d-inline-block w-50" @bind="searchText" placeholder="Search..." />
+    <button class="btn btn-sm btn-primary ms-2" @onclick="SearchAsync">Search</button>
+    <a class="btn btn-sm btn-success ms-2" href="/add_customer">Add Customer</a>
+    <button class="btn btn-sm btn-info ms-2" @onclick="LoadCustomersAsync">Refresh</button>
+</div>
+
+<p>Total Customers: @customers.Count</p>
+
+<table class="table table-sm">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Contact</th>
+            <th>Room No.</th>
+            <th>Room Type</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var c in customers)
+        {
+            <tr>
+                <td>@c.CustomerName</td>
+                <td>@c.ContactNumber</td>
+                <td>@c.RoomNumber</td>
+                <td>@c.RoomType</td>
+                <td>
+                    <a class="btn btn-sm btn-primary me-1" href="@($"/edit_customer/{c.CustomerId}")">Edit</a>
+                    <button class="btn btn-sm btn-danger" @onclick="() => ConfirmDelete(c.CustomerId)">Delete</button>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@code {
+    List<Customer> customers = new();
+    string searchText = "";
+
+    protected override async Task OnInitializedAsync()
+    {
+        await LoadCustomersAsync();
+    }
+
+    async Task LoadCustomersAsync()
+    {
+        customers = CustomerService.GetCustomers().ToList();
+    }
+
+    async Task SearchAsync()
+    {
+        customers = CustomerService.SearchCustomers(searchText).ToList();
+    }
+
+    async Task ConfirmDelete(int id)
+    {
+        var ok = await JS.InvokeAsync<bool>("confirm", $"Delete customer #{id}?");
+        if (!ok) return;
+
+        CustomerService.RemoveCustomer(id);
+        await LoadCustomersAsync();
+    }
+}

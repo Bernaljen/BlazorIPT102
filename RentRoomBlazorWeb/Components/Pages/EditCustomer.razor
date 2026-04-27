@@ -1,0 +1,68 @@
+﻿@page "/edit_customer/{Id:int}"
+@rendermode InteractiveServer
+@using RentRoomBlazorWeb.Models
+@using RentRoomBlazorWeb.Services
+@inject ICustomerService CustomerService
+@inject NavigationManager Navigation
+@using Microsoft.AspNetCore.Authorization
+@attribute [Authorize]
+
+<h3>Edit Customer</h3>
+
+@if (customer == null)
+{
+    <p>Loading...</p>
+}
+else
+{
+    <EditForm Model="customer" OnValidSubmit="SaveAsync">
+        <DataAnnotationsValidator />
+        <ValidationSummary />
+
+        <div class="mb-2">
+            <label>Name</label>
+            <InputText class="form-control" @bind-Value="customer.CustomerName" />
+        </div>
+
+        <div class="mb-2">
+            <label>Contact</label>
+            <InputText class="form-control" @bind-Value="customer.ContactNumber" />
+        </div>
+
+        <div class="mb-2">
+            <label>Room Number</label>
+            <InputNumber class="form-control" @bind-Value="customer.RoomNumber" />
+        </div>
+
+        <div class="mb-3">
+            <label>Room Type</label>
+            <InputText class="form-control" @bind-Value="customer.RoomType" />
+        </div>
+
+        <button class="btn btn-primary">Save</button>
+        <button type="button" class="btn btn-secondary ms-2" @onclick="Back">Back</button>
+    </EditForm>
+}
+
+@code {
+    [Parameter] public int Id { get; set; }
+    Customer? customer;
+
+    protected override void OnInitialized()
+    {
+        customer = CustomerService.GetCustomers().FirstOrDefault(x => x.CustomerId == Id);
+    }
+
+    async Task SaveAsync()
+    {
+        if (customer == null) return;
+
+        CustomerService.EditCustomer(customer);
+        Navigation.NavigateTo("/customers", true);
+    }
+
+    void Back()
+    {
+        Navigation.NavigateTo("/customers", true);
+    }
+}

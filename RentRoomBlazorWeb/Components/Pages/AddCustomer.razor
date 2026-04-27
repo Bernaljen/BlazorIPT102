@@ -1,0 +1,79 @@
+﻿@page "/add_customer"
+@rendermode InteractiveServer
+@using RentRoomBlazorWeb.Models
+@using RentRoomBlazorWeb.Services
+@inject ICustomerService CustomerService
+@inject NavigationManager Navigation
+@using Microsoft.AspNetCore.Authorization
+@attribute [Authorize]
+
+<h3>Add Customer</h3>
+
+@if (!string.IsNullOrEmpty(errorMessage))
+{
+    <div class="alert alert-danger">@errorMessage</div>
+}
+
+<div class="mb-2">
+    <label>Name</label>
+    <InputText class="form-control" @bind-Value="customer.CustomerName" />
+</div>
+
+<div class="mb-2">
+    <label>Contact</label>
+    <InputText class="form-control" @bind-Value="customer.ContactNumber" />
+</div>
+
+<div class="mb-2">
+    <label>Room Number</label>
+    <InputNumber class="form-control" @bind-Value="customer.RoomNumber" />
+</div>
+
+<div class="mb-3">
+    <label>Room Type</label>
+    <InputText class="form-control" @bind-Value="customer.RoomType" />
+</div>
+
+<div>
+    <button class="btn btn-primary" @onclick="SaveAsync" disabled="@isSaving">
+        @(isSaving ? "Saving..." : "Save")
+    </button>
+    <button class="btn btn-secondary ms-2" @onclick="Back">Back</button>
+</div>
+
+@code {
+    Customer customer = new();
+    bool isSaving = false;
+    string? errorMessage;
+
+    async Task SaveAsync()
+    {
+        if (string.IsNullOrWhiteSpace(customer.CustomerName) ||
+            string.IsNullOrWhiteSpace(customer.ContactNumber))
+        {
+            errorMessage = "Name and contact are required.";
+            return;
+        }
+
+        isSaving = true;
+
+        try
+        {
+            CustomerService.CreateCustomer(customer);
+            Navigation.NavigateTo("/customers", true);
+        }
+        catch (Exception ex)
+        {
+            errorMessage = ex.Message;
+        }
+        finally
+        {
+            isSaving = false;
+        }
+    }
+
+    void Back()
+    {
+        Navigation.NavigateTo("/customers", true);
+    }
+}
